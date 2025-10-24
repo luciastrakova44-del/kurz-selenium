@@ -1,0 +1,358 @@
+{
+  "id": "46ccf55f-0c71-49c2-9881-93de33b4daff",
+  "version": "2.0",
+  "name": "P01_Nahranie_Testu",
+  "url": "https://opensource-demo.orangehrmlive.com",
+  "tests": [{
+    "id": "46f77dba-8e8b-4ce8-adc0-756c7242e2a6",
+    "name": "T002_Kalkulacka_Google",
+    "commands": [{
+      "id": "2243b533-ef57-491b-8cac-b7d3f5f72149",
+      "comment": "",
+      "command": "open",
+      "target": "https://www.google.com/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "f5681a99-3bc1-46ff-a214-90c8c77ebe04",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1022x1021",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "9e7f323d-df03-4fa8-8dc5-f03aabfbeba6",
+      "comment": "",
+      "command": "click",
+      "target": "id=APjFqb",
+      "targets": [
+        ["id=APjFqb", "id"],
+        ["name=q", "name"],
+        ["css=#APjFqb", "css:finder"],
+        ["xpath=//textarea[@id='APjFqb']", "xpath:attributes"],
+        ["xpath=//textarea", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "ae24ea1b-19e3-436e-8daa-9f9e4996cca8",
+      "comment": "",
+      "command": "type",
+      "target": "id=APjFqb",
+      "targets": [
+        ["id=APjFqb", "id"],
+        ["name=q", "name"],
+        ["css=#APjFqb", "css:finder"],
+        ["xpath=//textarea[@id='APjFqb']", "xpath:attributes"],
+        ["xpath=//textarea", "xpath:position"]
+      ],
+      "value": "calc"
+    }, {
+      "id": "fef55716-a93c-4fff-81ae-31b459da2125",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=div:nth-child(4) .mXwfNd",
+      "targets": [
+        ["css=div:nth-child(4) .mXwfNd", "css:finder"],
+        ["xpath=//div[@id='_AEn6aPDeHKWKi-gPmOvj4QU_41']/div/div/div/div/div[4]/a/div", "xpath:idRelative"],
+        ["xpath=//div[4]/a/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "43bf8229-1263-4e5d-a444-8c854dfd70ec",
+      "comment": "",
+      "command": "mouseOver",
+      "target": "css=div:nth-child(2) > .C6AK7c .R1QWuf",
+      "targets": [
+        ["css=div:nth-child(2) > .C6AK7c .R1QWuf", "css:finder"],
+        ["xpath=//div[@id='_AEn6aPDeHKWKi-gPmOvj4QU_41']/div/div/div/div/div[2]/a/div/span", "xpath:idRelative"],
+        ["xpath=//div[2]/a/div/span", "xpath:position"],
+        ["xpath=//span[contains(.,'Obrázky')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "24a7ca15-22fa-4099-a4c7-712c450c5c3e",
+      "comment": "",
+      "command": "click",
+      "target": "css=tr:nth-child(3) > td:nth-child(2) > .A2W7l > .XRsWPe",
+      "targets": [
+        ["css=tr:nth-child(3) > td:nth-child(2) > .A2W7l > .XRsWPe", "css:finder"],
+        ["xpath=//div[@id='rso']/div/div/div/div/div/div/div/div/div[3]/div/table[2]/tbody/tr[3]/td[2]/div/div", "xpath:idRelative"],
+        ["xpath=//table[2]/tbody/tr[3]/td[2]/div/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "91912116-54e7-4edf-be18-08a8946c0b4a",
+      "comment": "",
+      "command": "click",
+      "target": "css=tr:nth-child(5) .mF5fo > .MEdqYd",
+      "targets": [
+        ["css=tr:nth-child(5) .mF5fo > .MEdqYd", "css:finder"],
+        ["xpath=//div[@id='rso']/div/div/div/div/div/div/div/div/div[3]/div/table[2]/tbody/tr[5]/td[4]/div/div", "xpath:idRelative"],
+        ["xpath=//tr[5]/td[4]/div/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "b0d6c087-0670-4784-98dc-fef5642ae4d6",
+      "comment": "",
+      "command": "click",
+      "target": "css=tr:nth-child(4) > td:nth-child(3) > .A2W7l > .XRsWPe",
+      "targets": [
+        ["css=tr:nth-child(4) > td:nth-child(3) > .A2W7l > .XRsWPe", "css:finder"],
+        ["xpath=//div[@id='rso']/div/div/div/div/div/div/div/div/div[3]/div/table[2]/tbody/tr[4]/td[3]/div/div", "xpath:idRelative"],
+        ["xpath=//table[2]/tbody/tr[4]/td[3]/div/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "e5370261-31e7-4cfc-85f1-778e99f67fd2",
+      "comment": "",
+      "command": "click",
+      "target": "css=.UUhRt",
+      "targets": [
+        ["css=.UUhRt", "css:finder"],
+        ["xpath=//div[@id='rso']/div/div/div/div/div/div/div/div/div[3]/div/table[2]/tbody/tr[5]/td[3]/div/div", "xpath:idRelative"],
+        ["xpath=//table[2]/tbody/tr[5]/td[3]/div/div", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "d7ae2450-0770-4dd2-ae19-ea3a53d22b8a",
+      "comment": "",
+      "command": "mouseDownAt",
+      "target": "css=.TIGsTb",
+      "targets": [
+        ["css=.TIGsTb", "css:finder"],
+        ["xpath=//div[@id='rso']/div/div/div/div/div/div/div/div/div/div[2]", "xpath:idRelative"],
+        ["xpath=//div[2]/div/div/div/div/div/div/div/div/div/div/div/div[2]", "xpath:position"]
+      ],
+      "value": "640,48"
+    }, {
+      "id": "26a7442a-f70a-41cc-8f3d-147ebda5c6e7",
+      "comment": "",
+      "command": "mouseMoveAt",
+      "target": "css=.TIGsTb",
+      "targets": [
+        ["css=.TIGsTb", "css:finder"],
+        ["xpath=//div[@id='rso']/div/div/div/div/div/div/div/div/div/div[2]", "xpath:idRelative"],
+        ["xpath=//div[2]/div/div/div/div/div/div/div/div/div/div/div/div[2]", "xpath:position"]
+      ],
+      "value": "640,48"
+    }, {
+      "id": "b9af492a-783e-4c13-9291-dd0f57a935f3",
+      "comment": "",
+      "command": "mouseUpAt",
+      "target": "css=.TIGsTb",
+      "targets": [
+        ["css=.TIGsTb", "css:finder"],
+        ["xpath=//div[@id='rso']/div/div/div/div/div/div/div/div/div/div[2]", "xpath:idRelative"],
+        ["xpath=//div[2]/div/div/div/div/div/div/div/div/div/div/div/div[2]", "xpath:position"]
+      ],
+      "value": "640,48"
+    }, {
+      "id": "93231694-5514-46e7-b1f9-2a17d32b2503",
+      "comment": "",
+      "command": "click",
+      "target": "css=.TIGsTb",
+      "targets": [
+        ["css=.TIGsTb", "css:finder"],
+        ["xpath=//div[@id='rso']/div/div/div/div/div/div/div/div/div/div[2]", "xpath:idRelative"],
+        ["xpath=//div[2]/div/div/div/div/div/div/div/div/div/div/div/div[2]", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "b6c31f6f-71ea-4f98-bd62-b646d4fa2ba8",
+      "comment": "",
+      "command": "click",
+      "target": "id=cwos",
+      "targets": [
+        ["id=cwos", "id"],
+        ["css=#cwos", "css:finder"],
+        ["xpath=//span[@id='cwos']", "xpath:attributes"],
+        ["xpath=//div[@id='rso']/div/div/div/div/div/div/div/div/div/div[2]/div[2]/div/div/span", "xpath:idRelative"],
+        ["xpath=//div[2]/div[2]/div/div/span", "xpath:position"],
+        ["xpath=//span[contains(.,'8')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }]
+  }, {
+    "id": "2883f352-6ae0-425b-bcf1-692fdfced05c",
+    "name": "T001_Vyhladanie_Selenium_ID",
+    "commands": [{
+      "id": "893e31ed-beb6-49b5-975f-f543bfa13502",
+      "comment": "",
+      "command": "open",
+      "target": "https://www.google.com/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "3dedff82-1be0-44e0-ad40-86eeb757e4f2",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1021x1022",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "dccf6d29-2946-4283-80b6-07435a237ed2",
+      "comment": "",
+      "command": "type",
+      "target": "id=APjFqb",
+      "targets": [
+        ["id=APjFqb", "id"],
+        ["name=q", "name"],
+        ["css=#APjFqb", "css:finder"],
+        ["xpath=//textarea[@id='APjFqb']", "xpath:attributes"],
+        ["xpath=//textarea", "xpath:position"]
+      ],
+      "value": "selenium"
+    }, {
+      "id": "5018a013-2593-4941-b2eb-0c9bab9fb888",
+      "comment": "",
+      "command": "click",
+      "target": "css=#jZ2SBf b",
+      "targets": [
+        ["css=#jZ2SBf b", "css:finder"],
+        ["xpath=//div[@id='jZ2SBf']/div/span/b", "xpath:idRelative"],
+        ["xpath=//b", "xpath:position"],
+        ["xpath=//b[contains(.,' ide')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "e3eebee3-9750-4bc8-b171-f1980f664c90",
+      "comment": "",
+      "command": "setSpeed",
+      "target": "10000",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "e27b7b0f-b8de-4cf7-8f4b-c2f166f68690",
+    "name": "T003_HR_IS_Prihlasenie_Odhlasenie",
+    "commands": [{
+      "id": "03125a71-2c2c-40bf-8aba-da27bec9a551",
+      "comment": "",
+      "command": "open",
+      "target": "/web/index.php/auth/login",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "6e49a876-bef7-41ae-99ae-87431d3582cd",
+      "comment": "",
+      "command": "setWindowSize",
+      "target": "1021x1022",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "b3383ef5-d682-4a99-a95d-9aefd4c7861a",
+      "comment": "",
+      "command": "type",
+      "target": "name=username",
+      "targets": [
+        ["name=username", "name"],
+        ["css=.oxd-input--focus", "css:finder"],
+        ["xpath=//input[@name='username']", "xpath:attributes"],
+        ["xpath=//div[@id='app']/div/div/div/div/div[2]/div[2]/form/div/div/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[2]/input", "xpath:position"]
+      ],
+      "value": "Admin"
+    }, {
+      "id": "f06835fd-4f23-4936-a201-ce63051c563d",
+      "comment": "",
+      "command": "click",
+      "target": "name=password",
+      "targets": [
+        ["name=password", "name"],
+        ["css=.oxd-input--focus", "css:finder"],
+        ["xpath=//input[@name='password']", "xpath:attributes"],
+        ["xpath=//div[@id='app']/div/div/div/div/div[2]/div[2]/form/div[2]/div/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[2]/div/div[2]/input", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "0f880f70-7f69-4e24-9ba9-c30f64001b7d",
+      "comment": "",
+      "command": "type",
+      "target": "name=password",
+      "targets": [
+        ["name=password", "name"],
+        ["css=.oxd-input--focus", "css:finder"],
+        ["xpath=//input[@name='password']", "xpath:attributes"],
+        ["xpath=//div[@id='app']/div/div/div/div/div[2]/div[2]/form/div[2]/div/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[2]/div/div[2]/input", "xpath:position"]
+      ],
+      "value": "admin123"
+    }, {
+      "id": "90f5fd26-7ec4-4b18-872a-044f4bba50ef",
+      "comment": "",
+      "command": "sendKeys",
+      "target": "name=password",
+      "targets": [
+        ["name=password", "name"],
+        ["css=.oxd-input--focus", "css:finder"],
+        ["xpath=//input[@name='password']", "xpath:attributes"],
+        ["xpath=//div[@id='app']/div/div/div/div/div[2]/div[2]/form/div[2]/div/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[2]/div/div[2]/input", "xpath:position"]
+      ],
+      "value": "${KEY_ENTER}"
+    }, {
+      "id": "c46be62c-cf46-4b86-a583-07affd440132",
+      "comment": "",
+      "command": "click",
+      "target": "css=.bi-caret-down-fill",
+      "targets": [
+        ["css=.bi-caret-down-fill", "css:finder"],
+        ["xpath=//div[@id='app']/div/div/header/div/div[3]/ul/li/span/i", "xpath:idRelative"],
+        ["xpath=//span/i", "xpath:position"]
+      ],
+      "value": ""
+    }, {
+      "id": "f0b506a2-57b1-4f0b-93f6-a963cba51c13",
+      "comment": "",
+      "command": "click",
+      "target": "linkText=Logout",
+      "targets": [
+        ["linkText=Logout", "linkText"],
+        ["css=li:nth-child(4) > .oxd-userdropdown-link", "css:finder"],
+        ["xpath=//a[contains(text(),'Logout')]", "xpath:link"],
+        ["xpath=//div[@id='app']/div/div/header/div/div[3]/ul/li/ul/li[4]/a", "xpath:idRelative"],
+        ["xpath=//a[contains(@href, '/web/index.php/auth/logout')]", "xpath:href"],
+        ["xpath=//li/ul/li[4]/a", "xpath:position"],
+        ["xpath=//a[contains(.,'Logout')]", "xpath:innerText"]
+      ],
+      "value": ""
+    }, {
+      "id": "12fce7e9-9d48-4be6-990e-4dda033e0e3c",
+      "comment": "",
+      "command": "type",
+      "target": "name=password",
+      "targets": [
+        ["name=password", "name"],
+        ["css=.oxd-input--active", "css:finder"],
+        ["xpath=//input[@name='password']", "xpath:attributes"],
+        ["xpath=//div[@id='app']/div/div/div/div/div[2]/div[2]/form/div[2]/div/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[2]/div/div[2]/input", "xpath:position"]
+      ],
+      "value": "admin123"
+    }, {
+      "id": "03f3ee27-3d87-4d05-a717-53ba12326881",
+      "comment": "",
+      "command": "type",
+      "target": "name=username",
+      "targets": [
+        ["name=username", "name"],
+        ["css=.oxd-input--focus", "css:finder"],
+        ["xpath=//input[@name='username']", "xpath:attributes"],
+        ["xpath=//div[@id='app']/div/div/div/div/div[2]/div[2]/form/div/div/div[2]/input", "xpath:idRelative"],
+        ["xpath=//div[2]/input", "xpath:position"]
+      ],
+      "value": "Admin"
+    }]
+  }],
+  "suites": [{
+    "id": "c65a033c-598f-4275-bdef-3881d687ffea",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["46f77dba-8e8b-4ce8-adc0-756c7242e2a6"]
+  }],
+  "urls": ["https://www.google.sk/", "https://opensource-demo.orangehrmlive.com/"],
+  "plugins": []
+}

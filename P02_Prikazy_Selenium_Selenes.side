@@ -1,0 +1,144 @@
+{
+  "id": "b24057a8-eac7-46f9-b7ee-e7e57b2e95f5",
+  "version": "2.0",
+  "name": "P02_Prikazy_Selenium_Selenes",
+  "url": "https://google.sk",
+  "tests": [{
+    "id": "844ce8b3-f4ef-47e3-a4c2-4d9dd3d114dd",
+    "name": "TC_001_otvorenie_webstranok",
+    "commands": [{
+      "id": "ce25fbcc-614b-403d-9ca3-436e9a39f2dc",
+      "comment": "",
+      "command": "open",
+      "target": "https://google.sk",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "36565b11-a278-4278-a713-c9b009f4eb5d",
+      "comment": "",
+      "command": "open",
+      "target": "https://facebook.com",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "c5db1df2-a5b6-4eb4-a04b-721a19e83f24",
+      "comment": "",
+      "command": "open",
+      "target": "https://slovensko.sk",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "e209ab3e-6310-4cde-afd1-6884361d50c7",
+    "name": "TC_002_cakanie_element_wait",
+    "commands": [{
+      "id": "d427afa6-2a0d-49d8-b607-5b0ed6dd920a",
+      "comment": "",
+      "command": "open",
+      "target": "https://www.facebook.com",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "5c5384aa-7051-451d-973f-f7fedbbcd5f6",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=.fb_logo",
+      "targets": [
+        ["css=.fb_logo", "css:finder"],
+        ["xpath=//img[@alt='Facebook']", "xpath:img"],
+        ["xpath=//div[@id='content']/div/div/div/div/div/img", "xpath:idRelative"],
+        ["xpath=//div/div/div/img", "xpath:position"]
+      ],
+      "value": "3000"
+    }, {
+      "id": "84e90372-7221-42de-a0f1-2d073a0570ee",
+      "comment": "",
+      "command": "open",
+      "target": "https://www.slovensko.sk",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "5a9e963d-ed4b-476d-b9f1-e5727ce3bdbc",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#logo > img",
+      "targets": [
+        ["css=#logo > img", "css:finder"],
+        ["xpath=//img[@alt='Ústredný portál verejných služieb ľuďom']", "xpath:img"],
+        ["xpath=//a[@id='logo']/img", "xpath:idRelative"],
+        ["xpath=//a/img", "xpath:position"]
+      ],
+      "value": "2000"
+    }, {
+      "id": "06a346c1-6ba1-47db-8421-f28aec68cfb7",
+      "comment": "",
+      "command": "echo",
+      "target": "test úspešný",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "72c11548-aabe-4eca-904d-1d702f2c2455",
+    "name": "TC_003_cakanie_element_wait_visible",
+    "commands": [{
+      "id": "082c2fd1-fd51-4699-aee1-d9fa53e1a430",
+      "comment": "",
+      "command": "//moja poznámka Začiatok testu",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "4fabfe10-d418-4483-89f3-4bf85bf01e78",
+      "comment": "",
+      "command": "open",
+      "target": "https://www.google.com",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "712fe32b-edbc-482f-adff-6546b76b9002",
+      "comment": "",
+      "command": "//waitForElementVisible",
+      "target": "css=.fb_logo",
+      "targets": [],
+      "value": "3000"
+    }, {
+      "id": "f7a02f92-b014-469f-ac59-75575c9b6422",
+      "comment": "",
+      "command": "open",
+      "target": "https://www.alza.sk",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "a0fe80e5-e51f-439a-8179-b71483fec6ed",
+      "comment": "",
+      "command": "//waitForElementVisible",
+      "target": "css=#logo > img",
+      "targets": [],
+      "value": "2000"
+    }, {
+      "id": "b78d2eff-48fb-479e-8422-0f4da9243972",
+      "comment": "",
+      "command": "echo",
+      "target": "test úspešný",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "6c87ffac-4421-44e5-bb70-b55e8ee8eafa",
+      "comment": "",
+      "command": "//moja poznámka Koniec testu",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "7f8ea492-0df1-48e4-99a9-4e01b67d210b",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["844ce8b3-f4ef-47e3-a4c2-4d9dd3d114dd"]
+  }],
+  "urls": ["https://google.sk/"],
+  "plugins": []
+}
